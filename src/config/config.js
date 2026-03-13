@@ -72,8 +72,8 @@ const config = {
   
   // Frontend configuration
   frontend: {
-    url: process.env.FRONTEND_URL || 'http://localhost:5173',
-    devUrl: process.env.DEV_FRONTEND_URL || 'http://localhost:5173'
+    url: process.env.FRONTEND_URL || 'https://grant-nu.vercel.app/',
+    devUrl: process.env.DEV_FRONTEND_URL || 'https://grant-nu.vercel.app/'
   },
   
   // Email configuration

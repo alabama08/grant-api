@@ -67,9 +67,9 @@ const corsOptions = {
     
     const allowedOrigins = [
       // Production URLs
-      'https://grant-app-five.vercel.app',
-      'https://grantus.net',
-      'http://grantus.net',
+      'https://grant-nu.vercel.app/',
+      'https://grant-nu.vercel.app/',
+      'https://grant-nu.vercel.app/',
       
       // Development URLs
       'http://localhost:3000',
@@ -171,7 +171,7 @@ const validateEnvironmentVariables = () => {
     MONGODB_URI: process.env.MONGODB_URI || 'mongodb://localhost:27017/grant-GOV',
     JWT_SECRET: process.env.JWT_SECRET || generateSecureSecret(),
     REFRESH_TOKEN_SECRET: process.env.REFRESH_TOKEN_SECRET || generateSecureSecret(),
-    FRONTEND_URL: process.env.FRONTEND_URL || 'http://localhost:5173',
+    FRONTEND_URL: process.env.FRONTEND_URL || 'https://grant-nu.vercel.app/',
     API_URL: process.env.API_URL || null,
     ADMIN_SECRET: process.env.ADMIN_SECRET || 'default-admin-secret'
   };
